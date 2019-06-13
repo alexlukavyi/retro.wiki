@@ -1,5 +1,5 @@
 **General**
-_Team, roles, responsibilities   _
+*    Team, roles, responsibilities
 *    Risks
 *    Sprint reports
 *    Release notes
