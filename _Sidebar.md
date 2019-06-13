@@ -1,6 +1,5 @@
 **General**
 _Team, roles, responsibilities   _
-   * Retrospectives
 *    Risks
 *    Sprint reports
 *    Release notes
@@ -8,13 +7,11 @@ _Team, roles, responsibilities   _
 *    UX personas
 *    DOD
 *    DOR
-*    JIRA flow
+*    Flow
 *    Audits
 
-_Personal meetings_
-
 **Dev**
-   Arc* hitecture & Technologies
+*   Architecture & Technologies
 *    Environments
 *    Code guidelines
 *    Build versions
